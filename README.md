@@ -68,6 +68,7 @@ Read before relying on alerts: [risk disclosure](https://opscout.us/risk-disclos
 | `.claude-plugin/` and `.mcp.json` | Claude Code and Claude's plugin directory |
 | `plugin.json` and `mcp.json` | [Agent Plugins](https://agent-plugins.org) clients |
 | `gemini-extension.json` | Gemini CLI |
+| `assets/icon.png` | Claude's plugin directory listing |
 
 ## Support
 
