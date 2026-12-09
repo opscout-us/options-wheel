@@ -1,0 +1,15 @@
+{
+  "name": "opscout",
+  "description": "OpScout's plugins for Claude Code",
+  "owner": {
+    "name": "OSHER MEVIN, INC.",
+    "email": "support@opscout.us"
+  },
+  "plugins": [
+    {
+      "name": "options-wheel",
+      "source": "./",
+      "description": "Options wheel math, roll-or-assign rules and a target-entry checklist that work with no account, plus OpScout alerts when a cash-secured put, covered call or entry price meets your rule. Education, not financial advice."
+    }
+  ]
+}

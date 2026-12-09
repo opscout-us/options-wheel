@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "opscout": {
+      "type": "http",
+      "url": "https://api.opscout.us/mcp"
+    }
+  }
+}
