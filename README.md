@@ -4,7 +4,7 @@ The options wheel, worked out by your AI assistant: sell a cash-secured put on a
 
 | Skill | What it does | Needs |
 |---|---|---|
-| **wheel-math** | Premium yield, annualized return, breakeven and effective entry for a put or covered call, and the net credit of a roll. A small Python script does the arithmetic | Nothing |
+| **wheel-math** | Premium yield, annualized return, breakeven and effective entry for a put or covered call, and the net credit of a roll, with each step shown | Nothing |
 | **roll-or-assign** | The choices for a put or call near expiration (expire, assign, close, roll) with the math of each and the rules that separate them | Nothing |
 | **target-entry** | A target purchase price with a margin of safety, a quality checklist, and the routes to buy at or below it | Nothing |
 | **set-alerts** | OpScout Monitors that alert you when a put, covered call or entry price meets your rule | [OpScout](https://opscout.us/?utm_source=github&utm_medium=readme&utm_campaign=options-wheel) account and subscription |
@@ -52,7 +52,7 @@ wheel-math uses the bid as the premium, since that is what a seller can actually
 - Capital: strike − premium for a put, stock price − premium for a covered call.
 - Return for the period: premium / capital. Annualized: × 365 / days to 4:00 PM New York time on the expiration date.
 
-Some brokers divide by the full strike instead; the script prints that figure too. Fees, taxes and dividends are not included.
+Some brokers divide by the full strike instead; the skill gives that figure too. Fees, taxes and dividends are not included.
 
 ## How set-alerts works
 
@@ -65,10 +65,9 @@ Read before relying on alerts: [risk disclosure](https://opscout.us/risk-disclos
 | Path | Read by |
 |---|---|
 | `skills/<skill>/SKILL.md` | Every agent that reads [Agent Skills](https://agentskills.io) |
-| `.claude-plugin/` and `.mcp.json` | Claude Code and Claude's plugin directory |
+| `.claude-plugin/` and `.mcp.json` | Claude Code and Claude's plugin directory (the listing icon is in `.claude-plugin/`) |
 | `plugin.json` and `mcp.json` | [Agent Plugins](https://agent-plugins.org) clients |
 | `gemini-extension.json` | Gemini CLI |
-| `assets/icon.png` | Claude's plugin directory listing |
 
 ## Support
 

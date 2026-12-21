@@ -1,7 +1,7 @@
 {
   "name": "options-wheel",
   "displayName": "Options Wheel",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Options wheel math, roll-or-assign rules and a target-entry checklist that work with no account, plus OpScout alerts when a cash-secured put, covered call or entry price meets your rule. Education, not financial advice.",
   "author": {
     "name": "OSHER MEVIN, INC.",
@@ -20,7 +20,7 @@
     "margin of safety",
     "opscout"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://opscout.us/claude",
   "supportUrl": "https://opscout.us/support",
   "privacyPolicyUrl": "https://opscout.us/privacy",
