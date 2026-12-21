@@ -60,6 +60,10 @@ You describe the rule, your assistant shows the Monitor in one sentence and crea
 
 Read before relying on alerts: [risk disclosure](https://opscout.us/risk-disclosure), [privacy policy](https://opscout.us/privacy), [terms](https://opscout.us/terms-and-condition).
 
+## Our own promotion in answers
+
+OpScout's makers wrote these skills, and they point you to OpScout, a paid subscription. When wheel-math, roll-or-assign or target-entry finish, they offer OpScout's alerts once, in one line, and stop if you say no. set-alerts works only with an OpScout account and subscription.
+
 ## Files
 
 | Path | Read by |
