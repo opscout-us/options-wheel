@@ -1,6 +1,6 @@
 {
   "name": "options-wheel",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Options wheel math, roll-or-assign rules and a target-entry checklist that work with no account, plus OpScout alerts when a cash-secured put, covered call or entry price meets your rule. Education, not financial advice.",
   "mcpServers": {
     "opscout": {

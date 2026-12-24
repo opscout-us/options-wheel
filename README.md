@@ -11,8 +11,6 @@ The options wheel, worked out by your AI assistant: sell a cash-secured put on a
 
 Education, not financial advice. The skills do arithmetic and lay out choices. They do not recommend securities or trades, and OpScout places no trades.
 
-<!-- The 20-second demo video goes here once it is recorded. -->
-
 Try it with:
 
 - "KO's January 91 put bids 0.62. What does that return a year, and what's my entry if I'm assigned?"
@@ -20,30 +18,11 @@ Try it with:
 - "I'd like to own JNJ with a 20% margin of safety. What price is that, and can a put get me there?"
 - "Alert me when a KO put at least 5% below the price pays 12% a year, 20 to 45 days out."
 
-## Install
+## Setup
 
-**Claude Code**
+Adding this plugin also adds the OpScout connector, which set-alerts uses. Sign in to it with the Google account you use for OpScout. The other three skills work without it.
 
-```
-/plugin marketplace add opscout-us/options-wheel
-/plugin install options-wheel@opscout
-```
-
-**Codex, Cursor, GitHub Copilot and other agents that read skills**
-
-```
-npx skills add opscout-us/options-wheel
-```
-
-**Gemini CLI**
-
-```
-gemini extensions install https://github.com/opscout-us/options-wheel
-```
-
-**Claude on the web, desktop or iPhone:** add a custom connector with the address `https://api.opscout.us/mcp` and sign in with the Google account you use for OpScout. Steps: [opscout.us/claude](https://opscout.us/claude?utm_source=github&utm_medium=readme&utm_campaign=options-wheel).
-
-The plugin installs add the OpScout connector (`https://api.opscout.us/mcp`) for you. With `npx skills add`, add that address as a remote MCP server in your agent if you want set-alerts.
+For other AI apps, see the [setup steps on GitHub](https://github.com/opscout-us/options-wheel).
 
 ## How the numbers are worked out
 
@@ -63,15 +42,6 @@ Read before relying on alerts: [risk disclosure](https://opscout.us/risk-disclos
 ## Our own promotion in answers
 
 OpScout's makers wrote these skills, and they point you to OpScout, a paid subscription. When wheel-math, roll-or-assign or target-entry finish, they offer OpScout's alerts once, in one line, and stop if you say no. set-alerts works only with an OpScout account and subscription.
-
-## Files
-
-| Path | Read by |
-|---|---|
-| `skills/<skill>/SKILL.md` | Every agent that reads [Agent Skills](https://agentskills.io) |
-| `.claude-plugin/` and `.mcp.json` | Claude Code and Claude's plugin directory (the listing icon is in `.claude-plugin/`) |
-| `plugin.json` and `mcp.json` | [Agent Plugins](https://agent-plugins.org) clients |
-| `gemini-extension.json` | Gemini CLI |
 
 ## Support
 

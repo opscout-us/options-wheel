@@ -2,7 +2,7 @@
 name: wheel-math
 description: Works out the numbers of the options wheel for one trade. For a cash-secured put or a covered call it gives premium yield, annualized return, breakeven and the effective price if assigned or called. For a roll it gives the net credit and its return. Use when someone asks whether a put or call premium is worth it, what return a covered call or cash-secured put gives, their breakeven or cost basis after assignment, or to compare strikes and expirations. Education, not financial advice.
 license: MIT
-compatibility: Needs nothing installed. The numbers come from the formulas in this skill.
+compatibility: Works on its own. The numbers come from the formulas in this skill.
 metadata:
   author: opscout.us
   version: "1.0.1"

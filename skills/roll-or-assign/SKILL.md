@@ -30,7 +30,7 @@ Ask for what is missing, in one message:
 | Roll out | Close and sell a later expiration, same strike | Same |
 | Roll out and down (put) or out and up (call) | Lower strike, later date | Higher strike, later date |
 
-Work out each roll with the wheel-math skill when it is installed. Otherwise:
+Work out each roll with the wheel-math skill when you have it. Otherwise:
 
 - Net = new bid − cost to close (the ask). Positive is a credit.
 - Return of the roll = net / capital still tied up (the new strike for a put, the stock price for a call), annualized over the days added.
